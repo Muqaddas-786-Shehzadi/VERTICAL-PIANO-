@@ -1,0 +1,54 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 200px;
+    background-image: linear-gradient(to right,
+     #b84ec8, #8f94fb, #4ee1f2);
+    height: 100vh;
+    color: #911b8d;
+    text-shadow: #895297 2px 5px 2px;
+    font-size: 16px;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    margin-top: 30px;
+}
+
+/* Common key style */
+.key{
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* White keys */
+.white{
+    width: 50px;
+    height: 200px;
+    background: white;
+    color: black;
+    border: 1px solid #000;
+    margin: 0 2px;
+  
+}
+
+/* Black keys */
+.black{
+    width: 30px;
+    height: 120px;
+    background: #141414;
+    color: white;
+    margin-left: -15px;
+    margin-right: -15px;
+    z-index: 1;
+    border-radius: 0 0 5px 5px;
+}
+
+/* Click effect */
+.key:active{
+    transform: scale(0.97);
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.6);
+}
